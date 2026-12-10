@@ -1,0 +1,13 @@
+{
+  "name": "cbr-soap-proxy",
+  "version": "1.0.0",
+  "description": "SOAP Proxy Server and Client for CBR",
+  "main": "proxy.js",
+  "scripts": {
+    "proxy": "node proxy.js",
+    "client": "node client.js"
+  },
+  "dependencies": {
+    "soap": "^1.0.0"
+  }
+}
